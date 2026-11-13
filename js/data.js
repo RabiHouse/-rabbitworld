@@ -29,7 +29,7 @@ window.CHARS=[
  {t:{ja:"世話人との出会い",en:"Meeting her caretaker"},p:{
   ja:"小屋で4ヶ月ひとりで過ごしたらびこを、世話人はずっと見守り続けました。やがてお引越しして、今は隣の猫のねこみさんと仲良し。デジタルうさとなり、Rabbitflowerのモデルとして活躍中です。",
   en:"Rabiko spent four months alone in a hutch while her caretaker kept watching over her. Then she moved in, became best friends with the cat next door, Nekomi, and now works as a digital rabbit and Rabbitflower's model."}},
- {t:{ja:"もっと知りたい",en:"More"},ul:{ja:["♥らびこ♥の公式サイトを見る"],en:["Visit Rabiko's own site"]},link:"https://loverabiko.rabbitflowerdiary.com/about"}]},
+ {t:{ja:"もっと知りたい",en:"More"},ul:{ja:["♥らびこ♥の公式サイトを見る"],en:["Visit Rabiko's own site"]},link:"https://loverabiko.rabbitflowerdiary.com/"}]},
 {id:"jack",map:[76,57],img:"img/jack.webp",color:"#F28B8B",
  name:{ja:"ジャック・ラビー",en:"Jack Rabby"},
  role:{ja:"うさの島の大富豪のご子息／トップモデル／アーティスト",en:"Son of a wealthy family on Rabbit Island / Top model / Artist"},
